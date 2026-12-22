@@ -1,0 +1,5 @@
+# Example data: these areas are invented for the demo. They are not real risk zones.
+hazards:
+  - {name: Smoke area, lat: 39.7490, lon: 37.0130, radius_m: 520, level: 0.9}
+  - {name: Flooded street, lat: 39.7550, lon: 37.0240, radius_m: 380, level: 0.7}
+  - {name: Roadworks, lat: 39.7440, lon: 37.0190, radius_m: 300, level: 0.4}
